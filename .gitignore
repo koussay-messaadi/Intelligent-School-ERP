@@ -1,0 +1,28 @@
+# --- Dependencies / builds ---
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+
+# --- Runtime ---
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.mongodb-binaries/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
